@@ -1,4 +1,4 @@
-# Waypoint
+# Mapper Join
 
 A starter for a drone survey game that runs in the browser: plan and fly mapping missions, then turn the photos into a map that is scored against ground truth. Built with React, TypeScript, Tailwind CSS and Vite.
 
